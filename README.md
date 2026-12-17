@@ -1,2 +1,2 @@
-# python-
-this is first repo of mine
+# First-python
+This is my first reporasitary of mine.
